@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/SKILL.md
+!/README.md
+!/references/
+!/references/submit.md
+!/scripts/
+!/scripts/check.py
+!/scripts/profile.py
+!/tests/
+!/tests/smoke.py
